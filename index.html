@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<!--ALUNO: BRIAN BARRETO CASSAJUZ - ADS 5 SEMESTRE - FACULDADE ANHANGUERA DE OSASCO-->
+<!--PROF: MARCEL - CURSO: DESENVOLVIMENTO EM JAVASCRIPT-->
+    
+<!--ÚLTIMA ATUALIZAÇÃO FEITA EM: 18/05/2026-->
+
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <title>Pokedéx 1ª Geração</title>
+        <link rel="stylesheet" type="text/css" href="css/style.css">
+        <script src="./js/carregarQuadrinhos.js" defer></script>
+    </head>
+    
+    <body>
+        <!-- BARRA DE INFORMAÇÕES NO TOPO -->
+        <div id="top_info">
+            <div class="center">
+                <strong>Projeto de consumo de dados de API online<br>Brian Barreto Cassajuz - Faculdade Anhanguera de Osasco</strong>
+            </div>
+        </div>
+
+        <!-- AREA DO MENU -->
+        <div id="caixa_menu">
+            <div id="menu" class="center">
+                <div id="logo"></div>
+                <div class="item_menu">
+                    <a href="#header">Home</a>
+                </div>
+                <div class="item_menu">
+                    <a href="#pokedex">Pokédex</a>
+                </div>
+                <div class="item_menu">
+                    <a href="#sobre">Sobre</a>
+                </div>
+                <div class="item_menu">
+                    <a href="#informacoes">Informações</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- AREA DO CABEÇALHO -->
+        <div id="header">
+            <div id="caixa_header" class="center">
+                <div id="slogan">
+                    <h1>Se prepare treinador!</h1>
+                    <p>Venha conhecer todos os Pokemon descobertos na primeira geração!</p>
+                    <a href="#pokedex" class="btn_header">Descobrir Pokemon</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SEÇÃO POKÉDEX -->
+        <div id="pokedex">
+            <div class="seta">
+                <a href="#header"> Voltar ao topo </a>
+            </div>
+            <div id="caixa_pokedex" class="center">
+                <div class="titulo">
+                    <span>Pokémon da 1ª Geração</span>
+                </div>
+                <div class="conteudo">
+                    <div class="lista_pokemon" id="cardQuadrinhos"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEÇÃO SOBRE -->
+        <div id="sobre">
+            <div id="caixa_sobre" class="center">
+                <div class="titulo">
+                    <span>SOBRE A JORNADA</span>
+                </div>
+                <div class="conteudo_flex">
+                    <div class="texto_sobre">
+                        <h2>O significado da jornada</h2>
+                        <p>Todos adoramos ter companheiros em que podemos depender e ajudar, sejam eles fofinhos e adoráveis ou fortes e preparados para o combate.</p>
+                        <p>Desejamos uma boa jornada para você e seus Pokémon, treinador!</p>
+                    </div>
+                    <div class="imagem_sobre">
+                        <img src="img/fundo_pokebolas.jpeg" alt="Jornada Pokémon">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SEÇÃO INFORMAÇÕES -->
+        <div id="informacoes">
+            <div id="caixa_informacoes" class="center">
+                <div class="titulo">
+                    <span>Informações do Projeto</span>
+                </div>
+                <div class="grid_contatos">
+                    <div class="card_contato">
+                        <h3>Aluno:</h3>
+                        <p>Brian Barreto Cassajuz</p>
+                    </div>
+                    <div class="card_contato">
+                        <h3>Curso:</h3>
+                        <p>Faculdade Anhanguera - ADS<br>5º semestre - Noturno</p>
+                    </div>
+                    <div class="card_contato">
+                        <h3>Professor</h3>
+                        <p>Marcel<br>Desenvolvimento em Java Script</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- RODAPÉ -->
+        <div id="footer">
+           <div id="caixa_footer" class="center">
+                <strong>Projeto de consumo de dados de API online<br>Brian Barreto Cassajuz - Faculdade Anhanguera de Osasco</strong>
+            </div>
+        </div>
+    </body>
+</html>
